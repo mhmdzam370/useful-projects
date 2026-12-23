@@ -32,7 +32,7 @@
   https://github.com/abus-aikorea/voice-pro
 - **Duix-Avatar** — ⭐ 16,769 — إنسان رقمي (أفاتار) مفتوح المصدر بيشتغل أوفلاين؛ ينفع لفيديوهات الشرح والتسويق.
   https://github.com/duixcom/Duix-Avatar
-  - **Hex** — Free, open-source local voice dictation and no-bot meeting transcription for Mac, Windows, Linux and mobile; runs offline, audio stays on the device (by anomalyco).
+- **Hex** — Free, open-source local voice dictation and no-bot meeting transcription for Mac, Windows, Linux and mobile; runs offline, audio stays on the device (by anomalyco).
     https://anoma.ly/hex/
 
 ## جولة تانية — دبلجة واستنساخ صوت ومزامنة شفايف
